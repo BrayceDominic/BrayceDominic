@@ -24,6 +24,8 @@ Based in Tanzania, building for the world.
 
 > *"Great engineering is solving real problems with clarity and innovation."*
 
+[![BrayceDominic's GitHub stats](https://gitshine.com/card/BrayceDominic)](https://gitshine.com/stats/BrayceDominic)
+
 ---
 
 ## Tech Stack
