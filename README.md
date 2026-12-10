@@ -90,5 +90,4 @@ Live projects, case studies & screenshots — all at **[braycedominic.com](https
 
 <div align="center">
   <sub>Open to full-time, remote, and freelance opportunities.</sub>
-  [![BrayceDominic's GitHub stats](https://gitshine.com/card/BrayceDominic)](https://gitshine.com/stats/BrayceDominic)
 </div>
