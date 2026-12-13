@@ -84,8 +84,7 @@ I work across the stack, from backend architecture and API development to web an
 
 ## Featured Work
 
-Live projects, case studies & screenshots — all at **[braycedominic.com](https://braycedominic.com)**
-
+Explore my portfolio for selected projects, engineering case studies, and project showcases: **[braycedominic.com](https://braycedominic.com)**
 ---
 
 
