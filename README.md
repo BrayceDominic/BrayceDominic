@@ -22,7 +22,7 @@ I'm a Full-Stack Software Engineer focused on designing, building, and maintaini
 
 I work across the stack, from backend architecture and API development to web and mobile applications, with an emphasis on maintainability, performance, and practical engineering.
 
-> *"Talk is cheap. Show me the code.* - Linus Torvalds
+> *"Talk is cheap. Show me the code."* - Linus Torvalds
 
 [![BrayceDominic's GitHub stats](https://gitshine.com/card/BrayceDominic)](https://gitshine.com/stats/BrayceDominic)
 
