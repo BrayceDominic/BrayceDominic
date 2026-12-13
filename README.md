@@ -91,12 +91,14 @@ Explore my portfolio for selected projects, engineering case studies, and projec
 
 ## Let's Connect
 
-<div align="left">
+<div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-braycedominic.com-000000?style=for-the-badge&logo=vercel)](https://braycedominic.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Brayce_Dominic-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/brayce-dominic-9652a8263)
-[![Twitter](https://img.shields.io/badge/Twitter-@novyrab-1DA1F2?style=for-the-badge&logo=twitter)](https://x.com/novyrab)
-[![Email](https://img.shields.io/badge/Email-braycedominic11@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:braycedominic11@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://braycedominic.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/brayce-dominic-9652a8263)
+[![X](https://img.shields.io/badge/X-Follow%20Me-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/novyrab)
+[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:braycedominic11@gmail.com)
+
+</div>
 
 </div>
 
