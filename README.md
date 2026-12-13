@@ -4,11 +4,11 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=28&duration=3000&pause=1000&color=ffb74d&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Brayce+Dominic+%F0%9F%91%8B;Full+Stack+%26+Mobile+Engineer;Available+for+Remote+%7C+Freelance+%7C+Onsite" alt="Typing SVG" />
 </h1>
 
-<p><strong>Full Stack Engineer · Mobile App Developer · Systems Designer</strong></p>
+<p><strong>Software Engineer</strong></p>
 
 <p>
-  <code>Arusha, Tanzania</code> ·
-  <a href="https://braycedominic.com">braycedominic.com</a> ·
+  <code>Tanzania</code> ·
+  <a href="https://www.raycedominic.com">braycedominic.com</a> ·
   <a href="mailto:braycedominic11@gmail.com">braycedominic11@gmail.com</a>
 </p>
 
@@ -18,11 +18,11 @@
 
 ## Who I Am
 
-I build systems that work — not just products that look good.
-My focus is on **scalable architecture, clean APIs, and real-world usability** across web and mobile.
-Based in Tanzania, building for the world.
+I'm a Full-Stack Software Engineer focused on designing, building, and maintaining reliable software systems.
 
-> *"Great engineering is solving real problems with clarity and innovation."*
+I work across the stack, from backend architecture and API development to web and mobile applications, with an emphasis on maintainability, performance, and practical engineering.
+
+> *"Talk is cheap. Show me the code.* - Linus Torvalds
 
 [![BrayceDominic's GitHub stats](https://gitshine.com/card/BrayceDominic)](https://gitshine.com/stats/BrayceDominic)
 
