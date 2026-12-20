@@ -18,7 +18,7 @@
 
 ## Who I Am
 
-I'm a Full-Stack Software Engineer focused on designing, building, and maintaining reliable software systems.
+I'm a Software Engineer focused on designing, building, and maintaining reliable software systems.
 
 I work across the stack, from backend architecture and API development to web and mobile applications, with an emphasis on maintainability, performance, and practical engineering.
 
