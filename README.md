@@ -1,8 +1,27 @@
 <div align="center">
 
-<h1>
+<!-- <h1>
   <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=28&duration=3000&pause=1000&color=ffb74d&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Brayce+Dominic+%F0%9F%91%8B;Full+Stack+%26+Mobile+Engineer;Available+for+Remote+%7C+Freelance+%7C+Onsite" alt="Typing SVG" />
-</h1>
+</h1> -->
+
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:ffb74d&height=220&section=header&text=Brayce%20Dominic&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer&descSize=20&descAlignY=60" alt="Banner" width="100%" />
+
+  <a href="https://braycedominic.com">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=26&duration=3000&pause=1000&color=FFB74D&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Brayce+Dominic+%F0%9F%91%8B;Full+Stack+%26+Mobile+Software+Engineer;Building+apps+from+database+to+screen;Available+for+Remote+%7C+Freelance+%7C+Onsite" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <a href="https://braycedominic.com"><img src="https://img.shields.io/badge/Portfolio-braycedominic.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=ffb74d" alt="Portfolio" /></a>
+  <a href="https://github.com/BrayceDominic"><img src="https://img.shields.io/badge/GitHub-BrayceDominic-0f172a?style=for-the-badge&logo=github&logoColor=ffb74d" alt="GitHub" /></a>
+
+  <br/><br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb74d,100:0f172a&height=100&section=footer" alt="Footer" width="100%" />
+
+</div>
 
 <p><strong>Software Engineer</strong></p>
 
