@@ -6,7 +6,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:ffb74d&height=220&section=header&text=Brayce%20Dominic&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer&descSize=20&descAlignY=60" alt="Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1120,50:0f172a,100:ffb74d&height=260&section=header&text=Brayce%20Dominic&fontSize=56&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=Software%20Engineer&descSize=20&descAlignY=62&descColor=ffb74d" alt="Banner" width="100%" />
 
   <a href="https://braycedominic.com">
     <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=26&duration=3000&pause=1000&color=FFB74D&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Brayce+Dominic+%F0%9F%91%8B;Full+Stack+%26+Mobile+Software+Engineer;Building+apps+from+database+to+screen;Available+for+Remote+%7C+Freelance+%7C+Onsite" alt="Typing SVG" />
@@ -19,7 +19,7 @@
 
   <br/><br/>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb74d,100:0f172a&height=100&section=footer" alt="Footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb74d,50:0f172a,100:0b1120&height=120&section=footer&animation=twinkling" alt="Footer" width="100%" />
 
 </div>
 
@@ -27,13 +27,13 @@
 
 <p>
   <code>Tanzania</code> ·
-  <a href="https://www.raycedominic.com">braycedominic.com</a> ·
+  <a href="https://braycedominic.com">braycedominic.com</a> ·
   <a href="mailto:braycedominic11@gmail.com">braycedominic11@gmail.com</a>
 </p>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1120,50:ffb74d,100:0b1120&height=3&animation=twinkling" width="100%" alt="" />
 
 ## Who I Am
 
@@ -45,7 +45,7 @@ I work across the stack, from backend architecture and API development to web an
 
 [![BrayceDominic's GitHub stats](https://gitshine.com/card/BrayceDominic)](https://gitshine.com/stats/BrayceDominic)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1120,50:ffb74d,100:0b1120&height=3&animation=twinkling" width="100%" alt="" />
 
 ## Tech Stack
 
@@ -99,14 +99,14 @@ I work across the stack, from backend architecture and API development to web an
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
----
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1120,50:ffb74d,100:0b1120&height=3&animation=twinkling" width="100%" alt="" />
 
 ## Featured Work
 
----
 Explore my portfolio for selected projects, engineering case studies, and project showcases: **[braycedominic.com](https://braycedominic.com)**
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1120,50:ffb74d,100:0b1120&height=3&animation=twinkling" width="100%" alt="" />
 
 ## Let's Connect
 
@@ -121,7 +121,7 @@ Explore my portfolio for selected projects, engineering case studies, and projec
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1120,50:ffb74d,100:0b1120&height=3&animation=twinkling" width="100%" alt="" />
 
 <div align="center">
   <sub>Open to full-time, remote, and freelance opportunities.</sub>
