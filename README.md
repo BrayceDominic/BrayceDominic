@@ -17,13 +17,13 @@
   <a href="https://braycedominic.com"><img src="https://img.shields.io/badge/Portfolio-braycedominic.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=ffb74d" alt="Portfolio" /></a>
   <a href="https://github.com/BrayceDominic"><img src="https://img.shields.io/badge/GitHub-BrayceDominic-0f172a?style=for-the-badge&logo=github&logoColor=ffb74d" alt="GitHub" /></a>
 
-  <br/><br/>
+  <!-- <br/><br/>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb74d,50:0f172a,100:0b1120&height=120&section=footer&animation=twinkling" alt="Footer" width="100%" />
 
 </div>
 
-<p><strong>Software Engineer</strong></p>
+<p><strong>Software Engineer</strong></p> -->
 
 <p>
   <code>Tanzania</code> ·
