@@ -16,6 +16,8 @@
 
   <a href="https://braycedominic.com"><img src="https://img.shields.io/badge/Portfolio-braycedominic.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=ffb74d" alt="Portfolio" /></a>
   <a href="https://github.com/BrayceDominic"><img src="https://img.shields.io/badge/GitHub-BrayceDominic-0f172a?style=for-the-badge&logo=github&logoColor=ffb74d" alt="GitHub" /></a>
+  <a href="mailto:braycedominic11@gmail.com"><img src="https://img.shields.io/badge/Email-braycedominic11%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=ffb74d" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Location-Tanzania-0f172a?style=for-the-badge&logo=googlemaps&logoColor=ffb74d" alt="Location" />
 
   <!-- <br/><br/>
 
@@ -24,12 +26,6 @@
 </div>
 
 <p><strong>Software Engineer</strong></p> -->
-
-<p>
-  <code>Tanzania</code> ·
-  <a href="https://braycedominic.com">braycedominic.com</a> ·
-  <a href="mailto:braycedominic11@gmail.com">braycedominic11@gmail.com</a>
-</p>
 
 </div>
 
